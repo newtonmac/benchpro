@@ -1,42 +1,6 @@
 {
   "runs": [
     {
-      "id": "20260717_061324_workbench",
-      "timestamp": "2026-07-17T06:13:24+00:00",
-      "keyword": "workbench",
-      "location": "Detroit, Michigan",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260717_061410_work_bench",
-      "timestamp": "2026-07-17T06:14:10+00:00",
-      "keyword": "work bench",
-      "location": "Houston, Texas",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260717_061449_workbenches",
-      "timestamp": "2026-07-17T06:14:49+00:00",
-      "keyword": "workbenches",
-      "location": "Philadelphia, Pennsylvania",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260717_061531_work_benches",
-      "timestamp": "2026-07-17T06:15:31+00:00",
-      "keyword": "work benches",
-      "location": "New York, New York",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
       "id": "20260717_090447_workbench",
       "timestamp": "2026-07-17T09:04:47+00:00",
       "keyword": "workbench",
@@ -69428,6 +69392,291 @@
           "title": "96\"84 \" 72\"60 \" 48\"Adjustable Height Workbench with Power Outlet & Pegboard, Work bench table, Garage workbench, Work bench with drawers, 28 \" -40",
           "price": "$135.84",
           "store": "Temu",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261130_195240_workbench",
+      "timestamp": "2026-11-30T19:52:40+00:00",
+      "keyword": "workbench",
+      "location": "Los Angeles, California",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261130_195322_work_bench",
+      "timestamp": "2026-11-30T19:53:22+00:00",
+      "keyword": "work bench",
+      "location": "Philadelphia, Pennsylvania",
+      "sponsored": [],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "Philadelphia",
+          "price": "$119.99",
+          "store": "Yukon 48 in. Workbench With Light",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "Adjustable Height Workbench, 72 x 30\", Shop Top Square Edge, Black Global Industrial",
+          "price": "$359.95",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "WORKPRO Hardwood Worktable | 2000 LBS Capacity | Adjustable Workbench with Power Outlets",
+          "price": "$219.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "Philadelphia",
+          "price": "$298.00",
+          "store": "Lowe's",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "VEVOR Adjustable Workbench, 5000 lbs Capacity, 72 x 24 Inch / 96 x 24 Inch Oak Wood Top Workstation with 4 AC Outlets & 2 USB Ports, Heavy-Duty",
+          "price": "$280.67",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "Adjustable Height Industrial Packing Table | ULINE | 72x30\" | Composite Top",
+          "price": "$390.00",
+          "store": "ULINE",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "96\" 2-Tier Heavy Duty Adjustable Workbench with Drawer, Pegboard, Power Outlets and Storage Shelf WFX Utility",
+          "price": "$470.00",
+          "store": "Wayfair",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "96\"84 \" 72\"60 \" 48\"Adjustable Height Workbench with Power Outlet & Pegboard, Work bench table, Garage workbench, Work bench with drawers, 28 \" -40",
+          "price": "$135.84",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "96\"84\"72\" Heavy Duty Workbench, 2-Tier Adjustable Work Table with Power Outlet And Pegboard, 5000 LBS Capacity Rubber Wood Bench for Garage",
+          "price": "$307.30",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "91 in Height-Adjustable Industrial Workbench Mfw1000, 50 - 66 in High, 32 in Deep, incl. Multiplex Worktop, Pegboard, 2 Door Cabinets (Wst), 2 Drawer",
+          "price": "$990.00",
+          "store": "Topregal US",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261130_195407_workbenches",
+      "timestamp": "2026-11-30T19:54:07+00:00",
+      "keyword": "workbenches",
+      "location": "San Diego, California",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "Benches, Desks & Tables",
+          "domain": "rackandshelf.com",
+          "display_url": "https://rackandshelf.com \u203a storage-products \u203a benches-...",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "Best Workbenches for Garage & Home Workshops",
+          "domain": "4dock.com",
+          "display_url": "https://www.4dock.com \u203a Knowledge Center",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Work Tables and Benches - Industrial Supplies",
+          "domain": "texanindustrial.com",
+          "display_url": "https://texanindustrial.com \u203a store \u203a tool-storage \u203a work-t...",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "Best Garage Workbenches 2026: 8 Picks for Every Budget ...",
+          "domain": "thegarage.guide",
+          "display_url": "https://thegarage.guide \u203a reviews \u203a best-garage-workbe...",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "Best Work Benches",
+          "domain": "ebay.com",
+          "display_url": "https://www.ebay.com \u203a Work-Benches",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "20% OFF",
+          "price": "$295.96",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "Adjustable Height Industrial Packing Table | ULINE | 72x30\" | Composite Top",
+          "price": "$390",
+          "store": "ULINE",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "WORKPRO Workbench | 2000 LBS Load Capacity | 48\" Garage Worktable",
+          "price": "$219.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "96\"84 \" 72\"60 \" 48\"Adjustable Height Workbench with Power Outlet & Pegboard, Work bench for garage, Garage workbench 28 \"-40\"Height",
+          "price": "$208.99",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "REIBII Heavy-Duty Steel Workshop Rack | Adjustable Workbench & Pegboard | 3610 LBS Capacity",
+          "price": "$339",
+          "store": "Reibii",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "20% OFF",
+          "price": "$1,060",
+          "store": "1,325",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "20% OFF",
+          "price": "$287.96",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "20% OFF",
+          "price": "$1,199.20",
+          "store": "1,499",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "20% OFF",
+          "price": "$919.20",
+          "store": "1,149",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "20% OFF",
+          "price": "$980",
+          "store": "1,225",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261130_195447_work_benches",
+      "timestamp": "2026-11-30T19:54:47+00:00",
+      "keyword": "work benches",
+      "location": "Phoenix, Arizona",
+      "sponsored": [],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "20% OFF",
+          "price": "$295.96",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "96\"84\"72\" Heavy Duty Workbench, 2-Tier Adjustable Work Table with Power Outlet And Pegboard, 5000 LBS Capacity Rubber Wood Bench for Garage",
+          "price": "$307.30",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "WORKPRO Workbench | 2000 LBS Load Capacity | 48\" Garage Worktable",
+          "price": "$219.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "20% OFF",
+          "price": "$1,060",
+          "store": "1,325",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "REIBII Adjustable Workshop Workbench, Steel Storage Rack with Pegboard, 3610 LBS, for Garage & Basement, 84.25\"W \u00d7 23.23\"D \u00d7 72.05\"H",
+          "price": "$339",
+          "store": "Reibii",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "20% OFF",
+          "price": "$287.96",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "96\" 2-Tier Heavy Duty Adjustable Workbench with Drawer, Pegboard, Power Outlets and Storage Shelf WFX Utility",
+          "price": "$470",
+          "store": "Wayfair",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "96\"84 \" 72\"60 \" 48\"Adjustable Height Workbench with Power Outlet & Pegboard, Work bench table, Garage workbench, Work bench with drawers, 28 \" -40",
+          "price": "$135.84",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "91 in Height-Adjustable Industrial Workbench Mfw1000, 50 - 66 in High, 32 in Deep, incl. Multiplex Worktop, Pegboard, 2 Door Cabinets (Wst), 2 Drawer",
+          "price": "$990",
+          "store": "Topregal US",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "20% OFF",
+          "price": "$1,199.20",
+          "store": "1,499",
           "domain": ""
         }
       ]
