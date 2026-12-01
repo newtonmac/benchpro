@@ -1,78 +1,6 @@
 {
   "runs": [
     {
-      "id": "20260717_195824_workbench",
-      "timestamp": "2026-07-17T19:58:24+00:00",
-      "keyword": "workbench",
-      "location": "Houston, Texas",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260717_195905_work_bench",
-      "timestamp": "2026-07-17T19:59:05+00:00",
-      "keyword": "work bench",
-      "location": "New York, New York",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260717_195944_workbenches",
-      "timestamp": "2026-07-17T19:59:44+00:00",
-      "keyword": "workbenches",
-      "location": "New York, New York",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260717_200029_work_benches",
-      "timestamp": "2026-07-17T20:00:29+00:00",
-      "keyword": "work benches",
-      "location": "Chicago, Illinois",
-      "sponsored": [],
-      "organic": [
-        {
-          "position": 1,
-          "title": "Industrial Workbenches and Tables for Sale",
-          "domain": "benchdepot.com",
-          "link": "https://benchdepot.com/products/workbenches.html?srsltid=AfmBOoqDs3zMNWLUtDg_XdHEQIfih701U7rC2e4dWWmTvYHnwf8Kowyn",
-          "snippet": "Industrial Workbenches and Tables for SaleBench Depothttps://benchdepot.com \u203a products \u203a workbenches"
-        },
-        {
-          "position": 2,
-          "title": "Work Benches & Tops for Efficient Workspaces",
-          "domain": "lowes.com",
-          "link": "https://www.lowes.com/pl/tool-storage-work-benches/work-benches-tops/4294857655",
-          "snippet": "Work Benches & Tops for Efficient WorkspacesLowe'shttps://www.lowes.com \u203a tool-storage-work-benches \u203a w..."
-        },
-        {
-          "position": 3,
-          "title": "Workbenches",
-          "domain": "homedepot.com",
-          "link": "https://www.homedepot.com/b/Garage-Garage-Storage-Workbenches/N-5yc1vZ2fkpdfg",
-          "snippet": "WorkbenchesThe Home Depothttps://www.homedepot.com \u203a Garage \u203a Garage Storage"
-        },
-        {
-          "position": 4,
-          "title": "Shop Work Benches & Workbench Solutions | Gladiator",
-          "domain": "gladiatorgarageworks.com",
-          "link": "https://www.gladiatorgarageworks.com/pages/work-benches?srsltid=AfmBOorSb_VEbbDehIsFLQJin-Tj9eApwlHwftzkCiqhSIOTq1ji7PTq",
-          "snippet": "Shop Work Benches & Workbench Solutions | Gladiatorgladiatorgarageworks.comhttps://www.gladiatorgarageworks.com \u203a pages \u203a work-b..."
-        },
-        {
-          "position": 5,
-          "title": "Best Workbenches",
-          "domain": "amazon.com",
-          "link": "https://www.amazon.com/Best-Sellers-Workbenches/zgbs/hi/553602",
-          "snippet": "Best WorkbenchesAmazon.comhttps://www.amazon.com \u203a zgbs"
-        }
-      ],
-      "shopping": []
-    },
-    {
       "id": "20260717_224227_workbench",
       "timestamp": "2026-07-17T22:42:27+00:00",
       "keyword": "workbench",
@@ -70139,6 +70067,306 @@
           "title": "Workpro 96 inchx24 inch Large Workbench with Adjustable Height and Power Outlet, 4000 LBS Load Capacity Heavy-Duty Work Table for Garage, Workshop,",
           "price": "$239.89",
           "store": "Walmart",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261201_102007_workbench",
+      "timestamp": "2026-12-01T10:20:07+00:00",
+      "keyword": "workbench",
+      "location": "Chicago, Illinois",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261201_102046_work_bench",
+      "timestamp": "2026-12-01T10:20:46+00:00",
+      "keyword": "work bench",
+      "location": "Denver, Colorado",
+      "sponsored": [],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "VEVOR Adjustable Workbench 5000 lbs Capacity 96 x 24 Inch Oak Wood Top Workstation with 4 Ac Outlets & 2 Usb Ports Heavy-Duty Hardwood Worktable for",
+          "price": "$393.90",
+          "store": "vevor.ca",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "Titan 1,000 lb Wood-Top Workbench with Power/USB Outlets, Steel/Wood | Princess Auto",
+          "price": "$229.99",
+          "store": "Princess Auto",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "VEVOR Adjustable Workbench, 1500 lbs Capacity, with/ without Wheels 48 x 24 Inch Oak Wood Top Workbench with 26.3-40.2 Inch/ 28.5-42.3 Inch Height",
+          "price": "$171.65",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "Husky Standard-Duty 41 inch W 7-Drawer Mobile Workbench with Solid Wood Top in Gloss Blue",
+          "price": "$348.00",
+          "store": "Home Depot Canada",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "Industrial Packing Table - 72x30\", Composite Wood Top - ULINE Canada",
+          "price": "$558.00",
+          "store": "ULINE Canada",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "Williston Forge Solid Wood Workbench with 2 Drawers and Open Shelf, Natural Wood Tone, 60-Inch Rectangle, for Garage or Workshop",
+          "price": "$559.99",
+          "store": "Wayfair Canada",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "VEVOR Adjustable Workbench 1500 lbs Capacity 48 x 24 Inch Oak Wood Top Workbench with 26.3-40.2 Inch Height Adjustment Heavy-Duty Hardwood Worktable",
+          "price": "$188.90",
+          "store": "vevor.ca",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261201_102133_workbenches",
+      "timestamp": "2026-12-01T10:21:33+00:00",
+      "keyword": "workbenches",
+      "location": "New York, New York",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "Untitled",
+          "domain": "fastenal.com",
+          "display_url": "https://www.fastenal.com \u203a product \u203a details",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "https://www.lowes.com/pd/Wildaven-Steel-Workbench-...",
+          "domain": "lowes.com",
+          "display_url": "https://www.lowes.com \u203a de-at",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Work Benches For Garage With Drawers",
+          "domain": "amazon.com",
+          "display_url": "https://www.amazon.com \u203a work-benches-garage-drawers",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "Work Benches - Page 1",
+          "domain": "shop.sjf.com",
+          "display_url": "https://shop.sjf.com \u203a work-benches",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "Industrial Workbenches",
+          "domain": "wayfair.com",
+          "display_url": "https://www.wayfair.com \u203a ... \u203a Workbenches",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "VEVOR Adjustable Workbench 5000 lbs Capacity 96 x 24 Inch Oak Wood Top Workstation with 4 Ac Outlets & 2 Usb Ports Heavy-Duty Hardwood Worktable for",
+          "price": "$393.90",
+          "store": "vevor.ca",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "Standard Cabinet Workbench - 96x30\", Composite Wood Top - ULINE Canada",
+          "price": "$1,666.00",
+          "store": "ULINE Canada",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "KLETON Industrial Duty Workbench, Top & Legs Only, 1000 lbs. Cap., 60\" W x 24\" D, 34\" H (FN719)",
+          "price": "$565.00",
+          "store": "Tenaquip",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "Bold Series 5PC Garage Cabinetry Set \u00b7 24-Gauge Steel \u00b7 Fully Welded \u00b7 102\" W x 18\" D x 76.75\" H With RTA 24\" Depth Workbench - NewAge Products |",
+          "price": "$899.99",
+          "store": "NewAge Products",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "TMG Heavy Series 9-Ft 20-Drawer Stainless Steel Workbench",
+          "price": "$4,249.00",
+          "store": "4,499",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "Industrial Packing Table - 72x30\", Composite Wood Top - ULINE Canada",
+          "price": "$558.00",
+          "store": "ULINE Canada",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "Bold Series 5PC Garage Cabinetry Set \u00b7 24-Gauge Steel \u00b7 Fully Welded \u00b7 102\" W x 18\" D x 76.75\" H \u00b7 With RTA 24\" Depth Workbench - NewAge Products |",
+          "price": "$999.99",
+          "store": "NewAge Products",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "Industrial Packing Table - 96x30\", Composite Wood Top - ULINE Canada",
+          "price": "$808.00",
+          "store": "ULINE Canada",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "Titan 1,000 lb Wood-Top Workbench with Power/USB Outlets, Steel/Wood | Princess Auto",
+          "price": "$229.99",
+          "store": "Princess Auto",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "VEVOR Workbench with Pegboard & Drawer, 48L x 24W in Garage Work Bench, Heavy Duty for Garage, Workshop, Home, Adjustable Height, 2000 lbs Load,",
+          "price": "$246.06",
+          "store": "Temu",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261201_102215_work_benches",
+      "timestamp": "2026-12-01T10:22:15+00:00",
+      "keyword": "work benches",
+      "location": "Phoenix, Arizona",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "Best Workbenches for Garage & Home Workshops",
+          "domain": "4dock.com",
+          "display_url": "https://www.4dock.com \u203a Knowledge Center",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "https://www.homedepot.com/b/Garage-Garage-Storage-...",
+          "domain": "homedepot.com",
+          "display_url": "https://www.homedepot.com \u203a sturdy-workbench \u203a NCN...",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Workbenches - Urban Luxe Garage",
+          "domain": "urbanluxegarage.com",
+          "display_url": "https://urbanluxegarage.com \u203a collections \u203a workbenches",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "Up To 14 In / Workbenches / Material Handling",
+          "domain": "amazon.com",
+          "display_url": "https://www.amazon.com \u203a Workbenches-Up-14-Materia...",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "Portable Workbenches",
+          "domain": "woodcraft.com",
+          "display_url": "https://www.woodcraft.com \u203a collections \u203a portable-wor...",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "Bold Series 5PC Garage Cabinetry Set \u00b7 24-Gauge Steel \u00b7 Fully Welded \u00b7 102\" W x 18\" D x 76.75\" H With RTA 24\" Depth Workbench - NewAge Products |",
+          "price": "$899.99",
+          "store": "NewAge Products",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "VEVOR Adjustable Workbench 5000 lbs Capacity 96 x 24 Inch Oak Wood Top Workstation with 4 Ac Outlets & 2 Usb Ports Heavy-Duty Hardwood Worktable for",
+          "price": "$393.90",
+          "store": "vevor.ca",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "Standard Cabinet Workbench - 96x30\", Composite Wood Top - ULINE Canada",
+          "price": "$1,666.00",
+          "store": "ULINE Canada",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "Husky 6 ft. Adjustable Height Ready-to-Assemble Heavy Duty Solid Wood Top Steel Workbench in Black",
+          "price": "$368.00",
+          "store": "Home Depot Canada",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "VEVOR Workbench with Pegboard & Drawer, 48L x 24W in Garage Work Bench, Heavy Duty for Garage, Workshop, Home, Adjustable Height, 2000 lbs Load,",
+          "price": "$246.06",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "Bold Series 8PC Garage Cabinetry Set \u00b7 24-Gauge Steel \u00b7 Fully Welded \u00b7 180\" W x 18\" D x 76.75\" H - NewAge Products | Canada",
+          "price": "$1,299.99",
+          "store": "NewAge Products",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "Heavy Duty Garage Workbench 96\" 2-Tier w/ Power Outlets | WFX Utility",
+          "price": "$760.00",
+          "store": "Wayfair Canada",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "Bold Series 9PC Garage Cabinetry Set \u00b7 24-Gauge Steel \u00b7 Fully Welded \u00b7 132\" W x 18\" D x 76.75\" H - NewAge Products | Canada",
+          "price": "$2,199.99",
+          "store": "NewAge Products",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "Titan 1,000 lb Wood-Top Workbench with Power/USB Outlets, Steel/Wood | Princess Auto",
+          "price": "$229.99",
+          "store": "Princess Auto",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "KLETON Industrial-Duty Workbench, 1000 lbs Cap., 60\" W x 36\" D, 34\" H (FN768)",
+          "price": "$589.00",
+          "store": "Tenaquip",
           "domain": ""
         }
       ]
