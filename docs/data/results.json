@@ -1,42 +1,6 @@
 {
   "runs": [
     {
-      "id": "20260720_095255_workbench",
-      "timestamp": "2026-07-20T09:52:55+00:00",
-      "keyword": "workbench",
-      "location": "Seattle, Washington",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260720_095338_work_bench",
-      "timestamp": "2026-07-20T09:53:38+00:00",
-      "keyword": "work bench",
-      "location": "New York, New York",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260720_095421_workbenches",
-      "timestamp": "2026-07-20T09:54:21+00:00",
-      "keyword": "workbenches",
-      "location": "Chicago, Illinois",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260720_095504_work_benches",
-      "timestamp": "2026-07-20T09:55:04+00:00",
-      "keyword": "work benches",
-      "location": "Philadelphia, Pennsylvania",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
       "id": "20260720_173320_workbench",
       "timestamp": "2026-07-20T17:33:20+00:00",
       "keyword": "workbench",
@@ -71676,6 +71640,228 @@
           "title": "[BARGAIN] 10' Storage Workbench with 25 Drawers Red",
           "price": "$1,699",
           "store": "Chery Industrial",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261203_083409_workbench",
+      "timestamp": "2026-12-03T08:34:09+00:00",
+      "keyword": "workbench",
+      "location": "Seattle, Washington",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261203_083449_work_bench",
+      "timestamp": "2026-12-03T08:34:49+00:00",
+      "keyword": "work bench",
+      "location": "Detroit, Michigan",
+      "sponsored": [],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "20% OFF",
+          "price": "$295.96",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "Dearborn",
+          "price": "$119.99",
+          "store": "Yukon 48 in. Workbench With Light",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "Adjustable Height Industrial Packing Table | ULINE | 72x30\" | Composite Top",
+          "price": "$390",
+          "store": "ULINE",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "91 in Height-Adjustable Industrial Workbench Mfw1000, 50 - 66 in High, 32 in Deep, incl. Multiplex Worktop, Pegboard, 2 Door Cabinets (Wst), 2 Drawer",
+          "price": "$990",
+          "store": "Topregal US",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "60 inch Heavy-Duty Adjustable Workbench, Rubber Wood Shop Table with Wheels, Pegboard, Power Outlets, Workstation, Size: 60x 22 with Wheels, Black",
+          "price": "$149.99",
+          "store": "Walmart",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "Dearborn",
+          "price": "$169.99",
+          "store": "Yukon 60 In., 3-Drawer Hardwood Workbench",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261203_083530_workbenches",
+      "timestamp": "2026-12-03T08:35:30+00:00",
+      "keyword": "workbenches",
+      "location": "Phoenix, Arizona",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "Heavy Duty Metal Work Benches",
+          "domain": "pcfurniturestore.com",
+          "display_url": "https://www.pcfurniturestore.com \u203a shopping \u203a products",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "Industrial Work Benches (66)",
+          "domain": "apluswhs.com",
+          "display_url": "https://apluswhs.com \u203a ... \u203a Industrial Work Benches",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Portable Workbenches & Work Tables",
+          "domain": "nationwideindustrialsupply.com",
+          "display_url": "https://www.nationwideindustrialsupply.com \u203a workbenc...",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "MultiPurpose Workbenches",
+          "domain": "dragonfiretools.com",
+          "display_url": "https://dragonfiretools.com \u203a collections \u203a multipurpose...",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "Best Workbenches for Garage & Home Workshops",
+          "domain": "4dock.com",
+          "display_url": "https://www.4dock.com \u203a Knowledge Center",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261203_083609_work_benches",
+      "timestamp": "2026-12-03T08:36:09+00:00",
+      "keyword": "work benches",
+      "location": "New York, New York",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "Work Benches | Zoro.com",
+          "domain": "zoro.com",
+          "display_url": "https://www.zoro.com \u203a work-benches",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "Heavy-Duty Metal Workbenches - Steel Shop Tables | Lyon",
+          "domain": "lyonworkspace.com",
+          "display_url": "https://www.lyonworkspace.com \u203a cat \u203a metal-workben...",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Workbench made in USA",
+          "domain": "apluswhs.com",
+          "display_url": "https://apluswhs.com \u203a ... \u203a Workbench made in USA",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "Plastic / Workbenches / Material Handling",
+          "domain": "amazon.com",
+          "display_url": "https://www.amazon.com \u203a Workbenches-Plastic-Materia...",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "Best Workbenches",
+          "domain": "us.amazon.com",
+          "display_url": "https://us.amazon.com \u203a bestsellers",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "Gowanus",
+          "price": "$169.99",
+          "store": "Yukon 60 In., 3-Drawer Hardwood Workbench",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "91 in Height-Adjustable Industrial Workbench Mfw1000, 50 - 66 in High, 32 in Deep, incl. Multiplex Worktop, Pegboard, 2 Door Cabinets (Wst), 2 Drawer",
+          "price": "$990",
+          "store": "Topregal US",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "Yukon 48 in. Workbench With Light",
+          "price": "$119.99",
+          "store": "Harbor Freight Tools",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "48\" 60\" 96\"Heavy Duty Adjustable Workbench W/ Power Outlet & Pegboard - 28-40\" Height, 2000/5000 LBS Capacity, Thick Rubber Wood Top - for Garage,",
+          "price": "$109.24",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "WORKPRO Garage Workbench | 2000 LBS Load Capacity | 48\" Hardwood Worktable",
+          "price": "$219.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "20% OFF",
+          "price": "$815.20",
+          "store": "1,019",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "20% OFF",
+          "price": "$1,060",
+          "store": "1,325",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "20% OFF",
+          "price": "$551.20",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "20% OFF",
+          "price": "$287.96",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "20% OFF",
+          "price": "$295.96",
+          "store": "Global Industrial",
           "domain": ""
         }
       ]
