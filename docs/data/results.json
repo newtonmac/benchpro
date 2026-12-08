@@ -1,42 +1,6 @@
 {
   "runs": [
     {
-      "id": "20260723_171349_workbench",
-      "timestamp": "2026-07-23T17:13:49+00:00",
-      "keyword": "workbench",
-      "location": "Philadelphia, Pennsylvania",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260723_171431_work_bench",
-      "timestamp": "2026-07-23T17:14:31+00:00",
-      "keyword": "work bench",
-      "location": "Philadelphia, Pennsylvania",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260723_171516_workbenches",
-      "timestamp": "2026-07-23T17:15:16+00:00",
-      "keyword": "workbenches",
-      "location": "Dallas, Texas",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260723_171555_work_benches",
-      "timestamp": "2026-07-23T17:15:55+00:00",
-      "keyword": "work benches",
-      "location": "Denver, Colorado",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
       "id": "20260723_200817_workbench",
       "timestamp": "2026-07-23T20:08:17+00:00",
       "keyword": "workbench",
@@ -75478,6 +75442,78 @@
           "domain": ""
         }
       ]
+    },
+    {
+      "id": "20261208_061826_workbench",
+      "timestamp": "2026-12-08T06:18:26+00:00",
+      "keyword": "workbench",
+      "location": "Detroit, Michigan",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261208_061906_work_bench",
+      "timestamp": "2026-12-08T06:19:06+00:00",
+      "keyword": "work bench",
+      "location": "Phoenix, Arizona",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "Workbench Top",
+          "domain": "homedepot.com",
+          "display_url": "https://www.homedepot.com \u203a ... \u203a Workbenches",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "Shop Workbenches",
+          "domain": "mccoys.com",
+          "display_url": "https://www.mccoys.com \u203a shop \u203a workbenches",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "top rated Work Benches & Tops",
+          "domain": "lowes.com",
+          "display_url": "https://www.lowes.com \u203a tool-storage-work-benches \u203a w...",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "Build a Basic Workbench",
+          "domain": "tylynnm.com",
+          "display_url": "https://tylynnm.com \u203a DIY & Renovations \u203a Workshop",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "Best Workbenches",
+          "domain": "us.amazon.com",
+          "display_url": "https://us.amazon.com \u203a bestsellers",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261208_061952_workbenches",
+      "timestamp": "2026-12-08T06:19:52+00:00",
+      "keyword": "workbenches",
+      "location": "Seattle, Washington",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261208_062034_work_benches",
+      "timestamp": "2026-12-08T06:20:34+00:00",
+      "keyword": "work benches",
+      "location": "New York, New York",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
     }
   ]
 }
