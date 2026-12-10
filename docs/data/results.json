@@ -1,42 +1,6 @@
 {
   "runs": [
     {
-      "id": "20260726_090840_workbench",
-      "timestamp": "2026-07-26T09:08:40+00:00",
-      "keyword": "workbench",
-      "location": "Denver, Colorado",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260726_090918_work_bench",
-      "timestamp": "2026-07-26T09:09:18+00:00",
-      "keyword": "work bench",
-      "location": "San Diego, California",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260726_091004_workbenches",
-      "timestamp": "2026-07-26T09:10:04+00:00",
-      "keyword": "workbenches",
-      "location": "Denver, Colorado",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260726_091044_work_benches",
-      "timestamp": "2026-07-26T09:10:44+00:00",
-      "keyword": "work benches",
-      "location": "Atlanta, Georgia",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
       "id": "20260726_190634_workbench",
       "timestamp": "2026-07-26T19:06:34+00:00",
       "keyword": "workbench",
@@ -77330,6 +77294,42 @@
           "snippet": ""
         }
       ],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261210_075922_workbench",
+      "timestamp": "2026-12-10T07:59:22+00:00",
+      "keyword": "workbench",
+      "location": "Houston, Texas",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261210_080000_work_bench",
+      "timestamp": "2026-12-10T08:00:00+00:00",
+      "keyword": "work bench",
+      "location": "Chicago, Illinois",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261210_080039_workbenches",
+      "timestamp": "2026-12-10T08:00:39+00:00",
+      "keyword": "workbenches",
+      "location": "Los Angeles, California",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261210_080125_work_benches",
+      "timestamp": "2026-12-10T08:01:25+00:00",
+      "keyword": "work benches",
+      "location": "Philadelphia, Pennsylvania",
+      "sponsored": [],
       "organic": [],
       "shopping": []
     }
