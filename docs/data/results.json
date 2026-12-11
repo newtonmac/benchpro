@@ -1,42 +1,6 @@
 {
   "runs": [
     {
-      "id": "20260727_103553_workbench",
-      "timestamp": "2026-07-27T10:35:53+00:00",
-      "keyword": "workbench",
-      "location": "Phoenix, Arizona",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260727_103635_work_bench",
-      "timestamp": "2026-07-27T10:36:35+00:00",
-      "keyword": "work bench",
-      "location": "Atlanta, Georgia",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260727_103717_workbenches",
-      "timestamp": "2026-07-27T10:37:17+00:00",
-      "keyword": "workbenches",
-      "location": "Phoenix, Arizona",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260727_103754_work_benches",
-      "timestamp": "2026-07-27T10:37:54+00:00",
-      "keyword": "work benches",
-      "location": "Los Angeles, California",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
       "id": "20260727_173825_workbench",
       "timestamp": "2026-07-27T17:38:25+00:00",
       "keyword": "workbench",
@@ -77536,6 +77500,71 @@
       "timestamp": "2026-12-10T23:44:02+00:00",
       "keyword": "work benches",
       "location": "San Diego, California",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261211_075353_workbench",
+      "timestamp": "2026-12-11T07:53:53+00:00",
+      "keyword": "workbench",
+      "location": "Atlanta, Georgia",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261211_075438_work_bench",
+      "timestamp": "2026-12-11T07:54:38+00:00",
+      "keyword": "work bench",
+      "location": "Detroit, Michigan",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261211_075518_workbenches",
+      "timestamp": "2026-12-11T07:55:18+00:00",
+      "keyword": "workbenches",
+      "location": "Denver, Colorado",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "25+ Unbranded Steel Work Benches for sale",
+          "domain": "ebay.com",
+          "display_url": "https://www.ebay.com \u203a ... \u203a Work Benches",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "Workbench",
+          "domain": "target.com",
+          "display_url": "https://www.target.com \u203a ... \u203a Workbenches & Sawhorses",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Stationary Workbenches",
+          "domain": "geminimetalworks.com",
+          "display_url": "https://geminimetalworks.com \u203a stationary-workbenches",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "Trent Austin Design\u00ae 60? Workbench With Drawers",
+          "domain": "wayfair.com",
+          "display_url": "https://www.wayfair.com \u203a ... \u203a Workbenches",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261211_075604_work_benches",
+      "timestamp": "2026-12-11T07:56:04+00:00",
+      "keyword": "work benches",
+      "location": "Los Angeles, California",
       "sponsored": [],
       "organic": [],
       "shopping": []
