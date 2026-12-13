@@ -1,42 +1,6 @@
 {
   "runs": [
     {
-      "id": "20260729_093337_workbench",
-      "timestamp": "2026-07-29T09:33:37+00:00",
-      "keyword": "workbench",
-      "location": "Philadelphia, Pennsylvania",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260729_093419_work_bench",
-      "timestamp": "2026-07-29T09:34:19+00:00",
-      "keyword": "work bench",
-      "location": "Atlanta, Georgia",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260729_093502_workbenches",
-      "timestamp": "2026-07-29T09:35:02+00:00",
-      "keyword": "workbenches",
-      "location": "Seattle, Washington",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260729_093546_work_benches",
-      "timestamp": "2026-07-29T09:35:46+00:00",
-      "keyword": "work benches",
-      "location": "Chicago, Illinois",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
       "id": "20260729_170916_workbench",
       "timestamp": "2026-07-29T17:09:16+00:00",
       "keyword": "workbench",
@@ -78848,6 +78812,263 @@
           "title": "8% OFF",
           "price": "$308.11",
           "store": "VEVOR",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261213_222909_workbench",
+      "timestamp": "2026-12-13T22:29:09+00:00",
+      "keyword": "workbench",
+      "location": "Chicago, Illinois",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261213_222954_work_bench",
+      "timestamp": "2026-12-13T22:29:54+00:00",
+      "keyword": "work bench",
+      "location": "Atlanta, Georgia",
+      "sponsored": [],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "5% OFF",
+          "price": "$179.46",
+          "store": "vevor.ca",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "Industrial Packing Table - 72x30\", Composite Wood Top - ULINE Canada",
+          "price": "$558.00",
+          "store": "ULINE Canada",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "VEVOR Workbench with Pegboard & Storage, 48L x 24W in Garage Work Bench, Heavy Duty for Garage, Workshop, Home, Adjustable Height, 2000 lbs Load,",
+          "price": "$220.80",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "VEVOR Workbench with Pegboard & Drawer, 48L x 24W in Garage Work Bench, Heavy Duty for Garage, Workshop, Home, Adjustable Height, 2000 lbs Load,",
+          "price": "$220.80",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "VEVOR Adjustable Workbench, 1500 lbs Capacity, with/ without Wheels 48 x 24 Inch Oak Wood Top Workbench with 26.3-40.2 Inch/ 28.5-42.3 Inch Height",
+          "price": "$164.14",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "5% OFF",
+          "price": "$374.21",
+          "store": "vevor.ca",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261213_223040_workbenches",
+      "timestamp": "2026-12-13T22:30:40+00:00",
+      "keyword": "workbenches",
+      "location": "Chicago, Illinois",
+      "sponsored": [],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "VEVOR Workbench with Pegboard & Drawer, 48L x 24W in Garage Work Bench, Heavy Duty for Garage, Workshop, Home, Adjustable Height, 2000 lbs Load,",
+          "price": "$220.80",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "5% OFF",
+          "price": "$374.21",
+          "store": "vevor.ca",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "Standard Cabinet Workbench - 96x30\", Composite Wood Top - ULINE Canada",
+          "price": "$1,666.00",
+          "store": "ULINE Canada",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "Trent Austin Design Adjustable Workbench, 5000 lbs Capacity, 72 x 24 Inch Oak Wood Top Workstation with 4 AC Outlets & 2 USB Ports, Heavy-Duty Hardwoo",
+          "price": "$399.99",
+          "store": "Wayfair Canada",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "9-Piece Garage Cabinet Workbench Set, Pre-Assembled | TMG Industrial",
+          "price": "$2,499.00",
+          "store": "TMG Industrial",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "Bold Series 5PC Garage Cabinetry Set \u00b7 24-Gauge Steel \u00b7 Fully Welded \u00b7 72\" W x 18\" D x 59.25\" H - NewAge Products | Canada",
+          "price": "$899.99",
+          "store": "NewAge Products",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "Industrial Packing Table - 72x30\", Composite Wood Top - ULINE Canada",
+          "price": "$558.00",
+          "store": "ULINE Canada",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "60\" Adjustable Workbench, Heavy Duty Work Table with Rubber Wood Top, 4 AC Outlets and 2 USB Ports, Pegboard, Work Bench for Garage, Workshop, Home,",
+          "price": "$197.79",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "5% OFF",
+          "price": "$179.46",
+          "store": "vevor.ca",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "VEVOR Workbench with Pegboard & Storage, 48L x 24W in Garage Work Bench, Heavy Duty for Garage, Workshop, Home, Adjustable Height, 2000 lbs Load,",
+          "price": "$220.80",
+          "store": "Temu",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261213_223123_work_benches",
+      "timestamp": "2026-12-13T22:31:23+00:00",
+      "keyword": "work benches",
+      "location": "San Diego, California",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "Work Benches & Tops for Project Spaces",
+          "domain": "lowes.com",
+          "display_url": "https://www.lowes.com \u203a tool-storage-work-benches \u203a w...",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "Workbenches",
+          "domain": "homedepot.com",
+          "display_url": "https://www.homedepot.com \u203a Garage \u203a Garage Storage",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Amazon Best Sellers: Best Workbenches",
+          "domain": "amazon.com",
+          "display_url": "https://www.amazon.com \u203a zgbs",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "Industrial Workbenches and Tables for Sale",
+          "domain": "benchdepot.com",
+          "display_url": "https://benchdepot.com \u203a products \u203a workbenches",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "Shop Work Benches & Workbench Solutions | Gladiator",
+          "domain": "gladiatorgarageworks.com",
+          "display_url": "https://www.gladiatorgarageworks.com \u203a pages \u203a work-b...",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "5% OFF",
+          "price": "$179.46",
+          "store": "vevor.ca",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "10' Garage Cabinet Workbench with 30 Drawers & 2 Cabinets, 1,653 lb Capacity Stainless Steel Top, Stainless - Steelman",
+          "price": "$2,899.00",
+          "store": "Chery Industrial Canada",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "VEVOR Adjustable Workbench, 1500 lbs Capacity, with/ without Wheels 48 x 24 Inch Oak Wood Top Workbench with 26.3-40.2 Inch/ 28.5-42.3 Inch Height",
+          "price": "$164.14",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "Trent Austin Design Adjustable Workbench, 5000 lbs Capacity, 72 x 24 Inch Oak Wood Top Workstation with 4 AC Outlets & 2 USB Ports, Heavy-Duty Hardwoo",
+          "price": "$399.99",
+          "store": "Wayfair Canada",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "Standard Cabinet Workbench - 96x30\", Composite Wood Top - ULINE Canada",
+          "price": "$1,666.00",
+          "store": "ULINE Canada",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "Bold Series 5PC Garage Cabinetry Set \u00b7 24-Gauge Steel \u00b7 Fully Welded \u00b7 72\" W x 18\" D x 59.25\" H - NewAge Products | Canada",
+          "price": "$899.99",
+          "store": "NewAge Products",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "Bold Series 6PC Garage Cabinetry Set \u00b7 24-Gauge Steel \u00b7 Fully Welded \u00b7 132\" W x 18\" D x 76.75\" H - NewAge Products | Canada",
+          "price": "$1,759.99",
+          "store": "NewAge Products",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "60\" Adjustable Workbench, Heavy Duty Work Table with Rubber Wood Top, 4 AC Outlets and 2 USB Ports, Pegboard, Work Bench for Garage, Workshop, Home,",
+          "price": "$197.79",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "TMG Heavy Series 9-Ft 18-Drawer Workbench with Stainless Steel Top, B",
+          "price": "$3,999.00",
+          "store": "TMG Industrial",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "5% OFF",
+          "price": "$374.21",
+          "store": "vevor.ca",
           "domain": ""
         }
       ]
