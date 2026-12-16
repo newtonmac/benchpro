@@ -1,42 +1,6 @@
 {
   "runs": [
     {
-      "id": "20260731_201415_workbench",
-      "timestamp": "2026-07-31T20:14:15+00:00",
-      "keyword": "workbench",
-      "location": "Los Angeles, California",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260731_201459_work_bench",
-      "timestamp": "2026-07-31T20:14:59+00:00",
-      "keyword": "work bench",
-      "location": "Houston, Texas",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260731_201539_workbenches",
-      "timestamp": "2026-07-31T20:15:39+00:00",
-      "keyword": "workbenches",
-      "location": "San Diego, California",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260731_201620_work_benches",
-      "timestamp": "2026-07-31T20:16:20+00:00",
-      "keyword": "work benches",
-      "location": "Dallas, Texas",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
       "id": "20260731_225545_workbench",
       "timestamp": "2026-07-31T22:55:45+00:00",
       "keyword": "workbench",
@@ -80599,6 +80563,292 @@
       "sponsored": [],
       "organic": [],
       "shopping": []
+    },
+    {
+      "id": "20261216_150426_workbench",
+      "timestamp": "2026-12-16T15:04:26+00:00",
+      "keyword": "workbench",
+      "location": "San Diego, California",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261216_150513_work_bench",
+      "timestamp": "2026-12-16T15:05:13+00:00",
+      "keyword": "work bench",
+      "location": "Detroit, Michigan",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "Untitled",
+          "domain": "fastenal.com",
+          "display_url": "https://www.fastenal.com \u203a product \u203a details",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "Steel & Wood Workbenches You'll Love",
+          "domain": "wayfair.com",
+          "display_url": "https://www.wayfair.com \u203a ... \u203a Workbenches",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Steel Workbench Tool Storage Work Bench Workshop Tools ...",
+          "domain": "homeutilitygear.com",
+          "display_url": "https://homeutilitygear.com \u203a products \u203a steel-workbenc...",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "OUTWIND Workbench, Work Bench for Garage Oak Plank ...",
+          "domain": "walmart.com",
+          "display_url": "https://www.walmart.com \u203a ... \u203a Work Benches",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "Heavy-Duty Portable Workbench with Folding Design & ...",
+          "domain": "ebay.com",
+          "display_url": "https://www.ebay.com \u203a ... \u203a Work Benches",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261216_150555_workbenches",
+      "timestamp": "2026-12-16T15:05:55+00:00",
+      "keyword": "workbenches",
+      "location": "Seattle, Washington",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "Work Benches - Page 1",
+          "domain": "shop.sjf.com",
+          "display_url": "https://shop.sjf.com \u203a work-benches",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "70\"X47\" L-Shaped Heavy Duty Work Bench ...",
+          "domain": "ebay.com",
+          "display_url": "https://www.ebay.com \u203a ... \u203a Work Benches",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Work Benches For Garage With Drawers",
+          "domain": "amazon.com",
+          "display_url": "https://www.amazon.com \u203a work-benches-garage-drawers",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "Workbench",
+          "domain": "target.com",
+          "display_url": "https://www.target.com \u203a ... \u203a Workbenches & Sawhorses",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "Stationary Workbenches",
+          "domain": "geminimetalworks.com",
+          "display_url": "https://geminimetalworks.com \u203a stationary-workbenches",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "60 x 30 Adjustable Height Workbench C-Channel Leg - Birch Square Edge - Gray, Global Industrial",
+          "price": "$369.95",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "Adjustable Height Industrial Packing Table | ULINE | 72x30\" | Composite Top",
+          "price": "$390",
+          "store": "ULINE",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "72\"W x 30\"D Production Workbench - ESD Square Edge Complete Bench - Blue Global Industrial",
+          "price": "$1,159",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "72 x 30 Production Workbench - Shop Top Safety Edge Complete Bench - Blue Global Industrial",
+          "price": "$999",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "Complete Industrial Workbench With Plastic Laminate Square Edge, 60\" x 30\", Global Industrial",
+          "price": "$599",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "Adjustable Height Workbench, 72 x 30\", Shop Top Square Edge, Black Global Industrial",
+          "price": "$359.95",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "Workbench 96x30\" Composite Wood Top w/ MDF Core & Lacquer Finish | ULINE",
+          "price": "$565",
+          "store": "ULINE",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "72 x 30 Adjustable Height Workbench Square Tube Leg - ESD Square Edge - Blue Global Industrial",
+          "price": "$599",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "Industrial Workbench, Laminate Square Edge, 60\"W x 30\"D, Blue, Global Industrial",
+          "price": "$419.95",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "Deluxe Workstation Starter Table - 96x30\", Composite Wood Top - ULINE",
+          "price": "$975",
+          "store": "ULINE",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261216_150636_work_benches",
+      "timestamp": "2026-12-16T15:06:36+00:00",
+      "keyword": "work benches",
+      "location": "Denver, Colorado",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "70\"X47\" L-Shaped Heavy Duty Work Bench ...",
+          "domain": "ebay.com",
+          "display_url": "https://www.ebay.com \u203a ... \u203a Work Benches",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "Garage Tool Workbench",
+          "domain": "amazon.com",
+          "display_url": "https://www.amazon.com \u203a garage-tool-workbench \u203a k=...",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Industrial Workbenches",
+          "domain": "wayfair.com",
+          "display_url": "https://www.wayfair.com \u203a ... \u203a Workbenches",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "Workbenches, Mobile Work Stations and Portable ...",
+          "domain": "toolsource.com",
+          "display_url": "https://www.toolsource.com \u203a Tool Storage",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "https://www.lowes.com/pd/Wildaven-Steel-Workbench-...",
+          "domain": "lowes.com",
+          "display_url": "https://www.lowes.com \u203a ar-ma",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "60 x 30 Adjustable Height Workbench C-Channel Leg - Birch Square Edge - Gray, Global Industrial",
+          "price": "$369.95",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "Steel Assembly Table with Bottom Shelf - 72x36\" - ULINE",
+          "price": "$555",
+          "store": "ULINE",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "WORKPRO 48\" Adjustable Height Work Bench 2000 LBS Load Capacity Hardwood Worktable with Power Outlets",
+          "price": "$219.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "8% OFF",
+          "price": "$308.11",
+          "store": "VEVOR",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "91 in Height-Adjustable Industrial Workbench Mfw1000, 50 - 66 in High, 32 in Deep, incl. Multiplex Worktop, Pegboard, 2 Door Cabinets (Wst), 2 Drawer",
+          "price": "$990",
+          "store": "Topregal US",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "60\"W x 36\"D Production Workbench - ESD Safety Edge Complete Bench - Blue Global Industrial",
+          "price": "$1,325",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "Many Sizes, Accessories, Applications and Colors",
+          "price": "$1,390",
+          "store": "BenchDepot",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "L-Shaped Workbench, 72 x 78\", Adjustable Height, Shop Top Square Edge Global Industrial",
+          "price": "$689",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "Deluxe Workstation Starter Table - 96x30\", Composite Wood Top - ULINE",
+          "price": "$975",
+          "store": "ULINE",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "Adjustable Height Workbench, 72 x 30\", Shop Top Square Edge, Black Global Industrial",
+          "price": "$359.95",
+          "store": "Global Industrial",
+          "domain": ""
+        }
+      ]
     }
   ]
 }
