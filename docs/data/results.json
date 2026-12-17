@@ -1,42 +1,6 @@
 {
   "runs": [
     {
-      "id": "20260802_190549_workbench",
-      "timestamp": "2026-08-02T19:05:49+00:00",
-      "keyword": "workbench",
-      "location": "New York, New York",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260802_190634_work_bench",
-      "timestamp": "2026-08-02T19:06:34+00:00",
-      "keyword": "work bench",
-      "location": "Houston, Texas",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260802_190715_workbenches",
-      "timestamp": "2026-08-02T19:07:15+00:00",
-      "keyword": "workbenches",
-      "location": "San Diego, California",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260802_190801_work_benches",
-      "timestamp": "2026-08-02T19:08:01+00:00",
-      "keyword": "work benches",
-      "location": "Denver, Colorado",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
       "id": "20260803_065727_workbench",
       "timestamp": "2026-08-03T06:57:27+00:00",
       "keyword": "workbench",
@@ -81558,6 +81522,184 @@
           "title": "Luxor Industrial Workbench | 70.75\" Wide Steel Table | Detachable Power Strip",
           "price": "$844.08",
           "store": "KaTom Restaurant Supply",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261217_104603_workbench",
+      "timestamp": "2026-12-17T10:46:03+00:00",
+      "keyword": "workbench",
+      "location": "Atlanta, Georgia",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261217_104643_work_bench",
+      "timestamp": "2026-12-17T10:46:43+00:00",
+      "keyword": "work bench",
+      "location": "Dallas, Texas",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261217_104721_workbenches",
+      "timestamp": "2026-12-17T10:47:21+00:00",
+      "keyword": "workbenches",
+      "location": "Detroit, Michigan",
+      "sponsored": [],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "Global Industrial",
+          "price": "$369.95",
+          "store": "4.1(3.3K) \u00b7 30-day returns",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "ULINE",
+          "price": "$390.00",
+          "store": "4.7(72)",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "Industrial Packing Table - 72x30\", Composite Wood Top - ULINE",
+          "price": "$390.00",
+          "store": "unknown",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "Industrial Packing Table - 96x30\", Composite Wood Top - ULINE",
+          "price": "$565.00",
+          "store": "unknown",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "workprotools.com",
+          "price": "$219.99",
+          "store": "Workbenches \u2013 WORKPRO Tools",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "Harbor Freight Tools",
+          "price": "$119.99",
+          "store": "Shop workbenches now - Buy workbenches online",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "Yukon 48 in. Workbench With Light",
+          "price": "$119.99",
+          "store": "unknown",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "Yukon 60 In., 3-Drawer Hardwood Workbench",
+          "price": "$169.99",
+          "store": "unknown",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "Wayfair",
+          "price": "$429.99",
+          "store": "Wayfair",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "84\" 2-Tier Heavy Duty Adjustable Workbench with Drawer, Pegboard, Power Outlets and Storage Shelf WFX Utility",
+          "price": "$440.00",
+          "store": "Free by 12/22",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261217_104806_work_benches",
+      "timestamp": "2026-12-17T10:48:06+00:00",
+      "keyword": "work benches",
+      "location": "Dallas, Texas",
+      "sponsored": [],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "60 x 30 Adjustable Height Workbench C-Channel Leg - Birch Square Edge - Gray, Global Industrial",
+          "price": "$369.95",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "Deluxe Workstation Starter Table - 72x30\", Composite Wood Top - ULINE",
+          "price": "$755",
+          "store": "ULINE",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "8% OFF",
+          "price": "$239.11",
+          "store": "VEVOR",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "Dallas",
+          "price": "$119.99",
+          "store": "Yukon 48 in. Workbench With Light",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "WORKPRO Workbench | 48-Inch Adjustable Height | Hardwood Worktable with Power Outlets",
+          "price": "$219.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "Grizzly PRO T34536 10-Pc. 15 Drawer 8 Cabinet Modular Cabinet Set",
+          "price": "$2,895",
+          "store": "3,295",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "72\"W x 36\"D Production Workbench - ESD Safety Edge Complete Bench - Blue, Global Industrial",
+          "price": "$1,349",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "Garland",
+          "price": "$299.99",
+          "store": "Northern Tool",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "60 inch Heavy-Duty Adjustable Workbench, Rubber Wood Shop Table with Wheels, Pegboard, Power Outlets, Workstation, Size: 60x 22 with Wheels, Black",
+          "price": "$149.49",
+          "store": "Walmart",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "Deluxe Workstation Starter Table - 96x30\", Composite Wood Top - ULINE",
+          "price": "$975",
+          "store": "ULINE",
           "domain": ""
         }
       ]
