@@ -1,42 +1,6 @@
 {
   "runs": [
     {
-      "id": "20260805_225224_workbench",
-      "timestamp": "2026-08-05T22:52:24+00:00",
-      "keyword": "workbench",
-      "location": "Seattle, Washington",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260805_225304_work_bench",
-      "timestamp": "2026-08-05T22:53:04+00:00",
-      "keyword": "work bench",
-      "location": "Seattle, Washington",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260805_225347_workbenches",
-      "timestamp": "2026-08-05T22:53:47+00:00",
-      "keyword": "workbenches",
-      "location": "Detroit, Michigan",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260805_225426_work_benches",
-      "timestamp": "2026-08-05T22:54:26+00:00",
-      "keyword": "work benches",
-      "location": "Denver, Colorado",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
       "id": "20260806_062751_workbench",
       "timestamp": "2026-08-06T06:27:51+00:00",
       "keyword": "workbench",
@@ -83512,6 +83476,200 @@
           "title": "8' Adjustable Height Hardwood Workbench Hammered Granite",
           "price": "$552.49",
           "store": "Gladiator brand",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261221_113125_workbench",
+      "timestamp": "2026-12-21T11:31:25+00:00",
+      "keyword": "workbench",
+      "location": "Atlanta, Georgia",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "Workbenches",
+          "domain": "homedepot.com",
+          "display_url": "https://www.homedepot.com \u203a Garage \u203a Garage Storage",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "Work Benches & Tops for Project Spaces",
+          "domain": "lowes.com",
+          "display_url": "https://www.lowes.com \u203a tool-storage-work-benches \u203a w...",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Amazon Best Sellers: Best Workbenches",
+          "domain": "amazon.com",
+          "display_url": "https://www.amazon.com \u203a zgbs",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "Workbenches - Harbor Freight Tools",
+          "domain": "harborfreight.com",
+          "display_url": "https://www.harborfreight.com \u203a workbenches",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "Heavy Duty &Adjustable Garage Workbenches - Fleximounts",
+          "domain": "fleximounts.com",
+          "display_url": "https://www.fleximounts.com \u203a category \u203a workbench",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261221_113208_work_bench",
+      "timestamp": "2026-12-21T11:32:08+00:00",
+      "keyword": "work bench",
+      "location": "Phoenix, Arizona",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261221_113247_workbenches",
+      "timestamp": "2026-12-21T11:32:47+00:00",
+      "keyword": "workbenches",
+      "location": "Chicago, Illinois",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "Workbench",
+          "domain": "target.com",
+          "display_url": "https://www.target.com \u203a ... \u203a Workbenches & Sawhorses",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "Forum Industrial Arts Four-Station Steel Workbench with ...",
+          "domain": "draftingsuppliesdew.com",
+          "display_url": "https://draftingsuppliesdew.com \u203a ... \u203a Workbenches",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Work Bench For Garage",
+          "domain": "amazon.com",
+          "display_url": "https://www.amazon.com \u203a work-bench-garage",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "https://www.lowes.com/pd/Wildaven-Steel-Workbench-...",
+          "domain": "lowes.com",
+          "display_url": "https://www.lowes.com \u203a ar-ma",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "63in Steel Workbench Tool Storage Workshop Tools Table ...",
+          "domain": "ebay.com",
+          "display_url": "https://www.ebay.com \u203a ... \u203a Tool Boxes",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261221_113331_work_benches",
+      "timestamp": "2026-12-21T11:33:31+00:00",
+      "keyword": "work benches",
+      "location": "Seattle, Washington",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "Industrial Workbenches & Tables",
+          "domain": "source4industries.com",
+          "display_url": "https://www.source4industries.com \u203a Workbenches",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "High Quality Low Price Work Benches",
+          "domain": "apluswhs.com",
+          "display_url": "https://apluswhs.com \u203a industrial-work-benches \u203a heavy...",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Workbenches / Material Handling",
+          "domain": "amazon.com",
+          "display_url": "https://www.amazon.com \u203a Workbenches-Material-Hand...",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "3-Tier Heavy-Duty Portable Work Bench - 880 lbs Capacity ...",
+          "domain": "ebay.com",
+          "display_url": "https://www.ebay.com \u203a ... \u203a Work Benches",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "https://www.lowes.com/pd/Wildaven-Steel-Workbench-...",
+          "domain": "lowes.com",
+          "display_url": "https://www.lowes.com \u203a ar-ma",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "Yukon 48 in. Workbench With Light",
+          "price": "$119.99",
+          "store": "Harbor Freight Tools",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "60 x 30 Adjustable Height Workbench C-Channel Leg - Birch Square Edge - Gray, Global Industrial",
+          "price": "$369.95",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "WORKPRO Workbench with Power Strip | 2000 LBS Load Capacity | Metal Legs",
+          "price": "$219.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "Ranger RWB-2S Heavy-Duty Workbench with 2 Shelves",
+          "price": "$950",
+          "store": "BendPak",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "12 Drawer Pro Series Heavy Duty Garage Workbench 7ft with Swappable Drawers Gunmetal Gray",
+          "price": "$4,799",
+          "store": "Dragonfire Tool Storage",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "91 in Height-Adjustable Industrial Workbench Mfw1000, 50 - 66 in High, 32 in Deep, incl. Multiplex Worktop, Pegboard, 2 Door Cabinets (Wst), 2 Drawer",
+          "price": "$990",
+          "store": "Topregal US",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "Ranger RWB-2D Heavy-Duty Workbench with 2 Drawers and 1 Shelf",
+          "price": "$875",
+          "store": "BendPak",
           "domain": ""
         }
       ]
