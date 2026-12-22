@@ -1,42 +1,6 @@
 {
   "runs": [
     {
-      "id": "20260807_080931_workbench",
-      "timestamp": "2026-08-07T08:09:31+00:00",
-      "keyword": "workbench",
-      "location": "Dallas, Texas",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260807_081014_work_bench",
-      "timestamp": "2026-08-07T08:10:14+00:00",
-      "keyword": "work bench",
-      "location": "Seattle, Washington",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260807_081055_workbenches",
-      "timestamp": "2026-08-07T08:10:55+00:00",
-      "keyword": "workbenches",
-      "location": "San Diego, California",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260807_081140_work_benches",
-      "timestamp": "2026-08-07T08:11:40+00:00",
-      "keyword": "work benches",
-      "location": "Los Angeles, California",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
       "id": "20260807_164712_workbench",
       "timestamp": "2026-08-07T16:47:12+00:00",
       "keyword": "workbench",
@@ -84344,6 +84308,185 @@
       ],
       "organic": [],
       "shopping": []
+    },
+    {
+      "id": "20261222_144516_workbench",
+      "timestamp": "2026-12-22T14:45:16+00:00",
+      "keyword": "workbench",
+      "location": "Detroit, Michigan",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261222_144601_work_bench",
+      "timestamp": "2026-12-22T14:46:01+00:00",
+      "keyword": "work bench",
+      "location": "Atlanta, Georgia",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261222_144644_workbenches",
+      "timestamp": "2026-12-22T14:46:44+00:00",
+      "keyword": "workbenches",
+      "location": "Denver, Colorado",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "Work Benches - Page 1",
+          "domain": "shop.sjf.com",
+          "display_url": "https://shop.sjf.com \u203a work-benches",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "Tool Work Bench",
+          "domain": "amazon.com",
+          "display_url": "https://www.amazon.com \u203a tool-work-bench",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Industrial Workbenches - Wayfair",
+          "domain": "wayfair.com",
+          "display_url": "https://www.wayfair.com \u203a ... \u203a Workbenches",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "https://www.lowes.com/pd/Wildaven-Steel-Workbench-...",
+          "domain": "lowes.com",
+          "display_url": "https://www.lowes.com \u203a ar-ma",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "Forum Industrial Arts Four-Station Steel Workbench with ...",
+          "domain": "draftingsuppliesdew.com",
+          "display_url": "https://draftingsuppliesdew.com \u203a ... \u203a Workbenches",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261222_144723_work_benches",
+      "timestamp": "2026-12-22T14:47:23+00:00",
+      "keyword": "work benches",
+      "location": "San Diego, California",
+      "sponsored": [
+        {
+          "position": 1,
+          "title": "Workstation Bench",
+          "domain": "amazon.com",
+          "display_url": "https://www.amazon.com \u203a workstation-bench \u203a k=work...",
+          "snippet": ""
+        },
+        {
+          "position": 2,
+          "title": "Work Bench Wood Work Benches & Tops at Lowes.com",
+          "domain": "lowes.com",
+          "display_url": "https://www.lowes.com \u203a ... \u203a Work Benches & Tops",
+          "snippet": ""
+        },
+        {
+          "position": 3,
+          "title": "Industrial Workbenches",
+          "domain": "wayfair.com",
+          "display_url": "https://www.wayfair.com \u203a ... \u203a Workbenches",
+          "snippet": ""
+        },
+        {
+          "position": 4,
+          "title": "Workbench, Steel Workbenches for Garage, Heavy Duty ...",
+          "domain": "walmart.com",
+          "display_url": "https://www.walmart.com \u203a ... \u203a Work Benches",
+          "snippet": ""
+        },
+        {
+          "position": 5,
+          "title": "Steel Workbench Storage Work Bench Workshop Tools ...",
+          "domain": "ebay.com",
+          "display_url": "https://www.ebay.com \u203a ... \u203a Tool Boxes",
+          "snippet": ""
+        }
+      ],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "60 x 30 Adjustable Height Workbench C-Channel Leg - Birch Square Edge - Gray, Global Industrial",
+          "price": "$369.95",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "TMG 10' Commercial Workbench with Pegboard, Wood Top & Bench Vise",
+          "price": "$5,099.00",
+          "store": "TMG Industrial US",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "WORKPRO Adjustable Worktable | 2000 LBS Capacity | Hardwood Workbench | Power Outlets",
+          "price": "$219.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "VEVOR Adjustable Workbench 5000 Lbs Capacity 72x24 Inch Oak Wood Top Heavy-duty Worktable With 4 Ac Outlets & 2 Usb Ports For Garage Workshop",
+          "price": "$259.90",
+          "store": "VEVOR",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "Miramar",
+          "price": "$169.99",
+          "store": "Yukon 60 In., 3-Drawer Hardwood Workbench",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "Deluxe Workstation Starter Table - 96x30\", Composite Wood Top - ULINE",
+          "price": "$975.00",
+          "store": "ULINE",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "60-inch Heavy Duty Workbench with LED Light, Drawers, Outlets & Pegboards, 2000lbs Rubber Wood Mobile Rolling Tool Desk - ENJOYWOOD",
+          "price": "$219.99",
+          "store": "Enjoywood",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "Grizzly PRO T34657 72\" 15-Drawer Ultimate Rolling Tool Cabinet",
+          "price": "$930.75",
+          "store": "Grizzly Industrial",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "Gladiator Premier 4-Piece Garage Cabinet Set",
+          "price": "$1,749.99",
+          "store": "Garage Giant",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "Workbench w/ Maple Square Edge Top, 6 Drawers & 2 Cabinets, 72\"Wx30\"D, Gray, Global Industrial",
+          "price": "$1,499.00",
+          "store": "Global Industrial",
+          "domain": ""
+        }
+      ]
     }
   ]
 }
