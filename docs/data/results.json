@@ -1,42 +1,6 @@
 {
   "runs": [
     {
-      "id": "20260807_222818_workbench",
-      "timestamp": "2026-08-07T22:28:18+00:00",
-      "keyword": "workbench",
-      "location": "New York, New York",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260807_222856_work_bench",
-      "timestamp": "2026-08-07T22:28:56+00:00",
-      "keyword": "work bench",
-      "location": "Phoenix, Arizona",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260807_222935_workbenches",
-      "timestamp": "2026-08-07T22:29:35+00:00",
-      "keyword": "workbenches",
-      "location": "Houston, Texas",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260807_223013_work_benches",
-      "timestamp": "2026-08-07T22:30:13+00:00",
-      "keyword": "work benches",
-      "location": "Denver, Colorado",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
       "id": "20260808_074238_workbench",
       "timestamp": "2026-08-08T07:42:38+00:00",
       "keyword": "workbench",
@@ -84698,6 +84662,113 @@
       "timestamp": "2026-12-22T23:40:12+00:00",
       "keyword": "work benches",
       "location": "Seattle, Washington",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261223_015529_workbench",
+      "timestamp": "2026-12-23T01:55:29+00:00",
+      "keyword": "workbench",
+      "location": "Atlanta, Georgia",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261223_015608_work_bench",
+      "timestamp": "2026-12-23T01:56:08+00:00",
+      "keyword": "work bench",
+      "location": "Denver, Colorado",
+      "sponsored": [],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "Lakewood",
+          "price": "$169.99",
+          "store": "Yukon 60 In., 3-Drawer Hardwood Workbench",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "60 x 30 Adjustable Height Workbench C-Channel Leg - Birch Square Edge - Gray, Global Industrial",
+          "price": "$369.95",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "Husky Work Table | Adjustable Height Workbench | Solid Wood Top",
+          "price": "$149",
+          "store": "Home Depot",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "8% OFF",
+          "price": "$239.11",
+          "store": "VEVOR",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "Aurora",
+          "price": "$398",
+          "store": "Lowe's",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "Yukon 48 in. Workbench With Light",
+          "price": "$119.99",
+          "store": "Harbor Freight Tools",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "Adjustable Height Industrial Packing Table | ULINE | 72x30\" | Composite Top",
+          "price": "$390",
+          "store": "ULINE",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "Aurora",
+          "price": "$329.99",
+          "store": "Harbor Freight Tools",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "60 inch Heavy-Duty Adjustable Workbench, Rubber Wood Shop Table with Wheels, Pegboard, Power Outlets, Workstation, Size: 60x 22 with Wheels, Black",
+          "price": "$149.49",
+          "store": "Walmart",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "48\" 60\" 96\"Heavy Duty Adjustable Workbench W/ Power Outlet & Pegboard - 28-40\" Height, 2000/5000 LBS Capacity, Thick Rubber Wood Top - for Garage,",
+          "price": "$104.49",
+          "store": "Temu",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261223_015652_workbenches",
+      "timestamp": "2026-12-23T01:56:52+00:00",
+      "keyword": "workbenches",
+      "location": "Seattle, Washington",
+      "sponsored": [],
+      "organic": [],
+      "shopping": []
+    },
+    {
+      "id": "20261223_015735_work_benches",
+      "timestamp": "2026-12-23T01:57:35+00:00",
+      "keyword": "work benches",
+      "location": "San Diego, California",
       "sponsored": [],
       "organic": [],
       "shopping": []
