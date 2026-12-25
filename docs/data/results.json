@@ -1,42 +1,6 @@
 {
   "runs": [
     {
-      "id": "20260811_223517_workbench",
-      "timestamp": "2026-08-11T22:35:17+00:00",
-      "keyword": "workbench",
-      "location": "Atlanta, Georgia",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260811_223600_work_bench",
-      "timestamp": "2026-08-11T22:36:00+00:00",
-      "keyword": "work bench",
-      "location": "New York, New York",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260811_223640_workbenches",
-      "timestamp": "2026-08-11T22:36:40+00:00",
-      "keyword": "workbenches",
-      "location": "Atlanta, Georgia",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
-      "id": "20260811_223719_work_benches",
-      "timestamp": "2026-08-11T22:37:19+00:00",
-      "keyword": "work benches",
-      "location": "Los Angeles, California",
-      "sponsored": [],
-      "organic": [],
-      "shopping": []
-    },
-    {
       "id": "20260812_052951_workbench",
       "timestamp": "2026-08-12T05:29:51+00:00",
       "keyword": "workbench",
@@ -87749,6 +87713,298 @@
           "title": "VEVOR Adjustable Workbench, 5000 lbs. Capacity, 96 x 24 in. Oak Wood Top Workstation with 4-AC Outlets and 2-USB Ports",
           "price": "$301.41",
           "store": "Home Depot",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261225_231511_workbench",
+      "timestamp": "2026-12-25T23:15:11+00:00",
+      "keyword": "workbench",
+      "location": "Dallas, Texas",
+      "sponsored": [],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "Adjustable Height Workbench, C-Channel Leg, Maple Square Edge, 60\"W x 30\"D, Global Industrial",
+          "price": "$469.95",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "Adjustable Height Workbench, 60 x 36\", Maple Square Edge, Black Global Industrial",
+          "price": "$515.00",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "72x30 Adjustable Height Workbench C-Channel Leg - Birch Square Edge - Black, Global Industrial",
+          "price": "$409.95",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "WORKPRO Workbench with Power Strip | 2000 LBS Load Capacity | Metal Legs",
+          "price": "$219.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "Complete Industrial Workbench With Plastic Laminate Square Edge, 60\" x 30\", Global Industrial",
+          "price": "$599.00",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "Adjustable Height Workbench, 72 x 30\", Shop Top Square Edge, Black Global Industrial",
+          "price": "$359.95",
+          "store": "Global Industrial",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261225_231549_work_bench",
+      "timestamp": "2026-12-25T23:15:49+00:00",
+      "keyword": "work bench",
+      "location": "New York, New York",
+      "sponsored": [],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "WORKPRO Garage Workbench | 2000 LBS Capacity | 48\" Hardwood Worktable",
+          "price": "$219.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "Sponsored Products",
+          "price": "$219.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "Gowanus",
+          "price": "$119.99",
+          "store": "Yukon 48 in. Workbench With Light",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "VEVOR Adjustable Workbench, 5000 lbs. Capacity, 96 x 24 in. Oak Wood Top Workstation with 4-AC Outlets and 2-USB Ports",
+          "price": "$301.41",
+          "store": "Home Depot",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "8% OFF",
+          "price": "$239.11",
+          "store": "VEVOR",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "8% OFF",
+          "price": "$186.75",
+          "store": "garvee",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "Adjustable Height Industrial Packing Table | ULINE | 72x30\" | Composite Top",
+          "price": "$390.00",
+          "store": "ULINE",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "Gowanus",
+          "price": "$169.99",
+          "store": "Yukon 60 In., 3-Drawer Hardwood Workbench",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "Deluxe Workstation Starter Table - 96x30\", Composite Wood Top - ULINE",
+          "price": "$975.00",
+          "store": "ULINE",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "TMG 10' Commercial Workbench with Pegboard, Wood Top & Bench Vise",
+          "price": "$5,099.00",
+          "store": "TMG Industrial US",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261225_231636_workbenches",
+      "timestamp": "2026-12-25T23:16:36+00:00",
+      "keyword": "workbenches",
+      "location": "San Diego, California",
+      "sponsored": [],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "Adjustable Height Industrial Packing Table | ULINE | 72x30\" | Composite Top",
+          "price": "$390",
+          "store": "ULINE",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "72 x 30 Production Workbench - Shop Top Safety Edge Complete Bench - Blue Global Industrial",
+          "price": "$999",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "WORKPRO Garage Workbench | 2000 LBS Capacity | 48\" Hardwood Worktable",
+          "price": "$219.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "106\" Workbench Cabinet Set | Grizzly PRO T34536 | 10-Pc 15 Drawer Modular Storage",
+          "price": "$2,895",
+          "store": "3,295",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "TMG 10' Commercial Workbench with Pegboard, Wood Top & Bench Vise",
+          "price": "$5,099",
+          "store": "TMG Industrial US",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "8% OFF",
+          "price": "$308.11",
+          "store": "VEVOR",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "Yukon 48 in. Workbench With Light",
+          "price": "$119.99",
+          "store": "Harbor Freight Tools",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "Grantville",
+          "price": "$278.26",
+          "store": "Home Depot",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "2000-Pound Heavy-Duty Workbench with Shelves, for Garage Use Workbench 2000-Pound Steel Workbench, 47.24 Inches Wide X 15.75 Inches Deep X 47.24",
+          "price": "$160.36",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "Adjustable Workbench, 5000 lbs Capacity, 72 x 24 Inch Oak Wood Top Workstation with 4 AC Outlets & 2 USB Ports, Heavy-Duty Hardwood Worktable for",
+          "price": "$259.99",
+          "store": "Wayfair",
+          "domain": ""
+        }
+      ]
+    },
+    {
+      "id": "20261225_231715_work_benches",
+      "timestamp": "2026-12-25T23:17:15+00:00",
+      "keyword": "work benches",
+      "location": "New York, New York",
+      "sponsored": [],
+      "organic": [],
+      "shopping": [
+        {
+          "position": 1,
+          "title": "WORKPRO 60 Inch Adjustable Workbench 1500 LBS Load Capacity with Hardwood Top and Outlets",
+          "price": "$239.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 2,
+          "title": "WORKPRO Garage Workbench | 2000 LBS Capacity | 48\" Hardwood Worktable",
+          "price": "$219.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 3,
+          "title": "Welded Steel Workbench - 60x30\" - ULINE",
+          "price": "$650",
+          "store": "ULINE",
+          "domain": ""
+        },
+        {
+          "position": 4,
+          "title": "TMG 10' Commercial Workbench with Pegboard, Wood Top & Bench Vise",
+          "price": "$5,099",
+          "store": "TMG Industrial US",
+          "domain": ""
+        },
+        {
+          "position": 5,
+          "title": "WORKPRO Heavy-Duty Workbench | 5-Height Adjustable Casters & Power Outlets",
+          "price": "$175.99",
+          "store": "workprotools.com",
+          "domain": ""
+        },
+        {
+          "position": 6,
+          "title": "VEVOR Adjustable Workbench, 5000 lbs. Capacity, 96 x 24 in. Oak Wood Top Workstation with 4-AC Outlets and 2-USB Ports",
+          "price": "$301.41",
+          "store": "Home Depot",
+          "domain": ""
+        },
+        {
+          "position": 7,
+          "title": "Gladiator Premier 4-Piece Garage Cabinet Set",
+          "price": "$1,749.99",
+          "store": "Garage Giant",
+          "domain": ""
+        },
+        {
+          "position": 8,
+          "title": "60 x 30 Adjustable Height Workbench C-Channel Leg - Birch Square Edge - Gray, Global Industrial",
+          "price": "$369.95",
+          "store": "Global Industrial",
+          "domain": ""
+        },
+        {
+          "position": 9,
+          "title": "96\"84\"72\" Heavy Duty Workbench, 2-Tier Adjustable Work Table with Power Outlet And Pegboard, 5000 LBS Capacity Rubber Wood Bench for Garage",
+          "price": "$305.42",
+          "store": "Temu",
+          "domain": ""
+        },
+        {
+          "position": 10,
+          "title": "Gowanus",
+          "price": "$169.99",
+          "store": "Yukon 60 In., 3-Drawer Hardwood Workbench",
           "domain": ""
         }
       ]
